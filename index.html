@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kavyanjali Patil | Full Stack Web Developer Portfolio</title>
+  <meta name="description" content="Aspiring Software Engineer skilled in Java, Web Development, SQL, JavaScript, and CRUD-based applications. Explore projects, skills, education, and certifications." />
+  <meta name="keywords" content="Kavyanjali Patil, Java Developer, Software Engineer, Web Developer, Portfolio, HTML, CSS, JavaScript, MySQL, Karnataka, India" />
+  <meta name="author" content="Kavyanjali Basappa B Patil" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://kavyanjali-patil.vercel.app/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kavyanjali Patil | Full Stack Web Developer Portfolio" />
+  <meta property="og:description" content="Aspiring Software Engineer skilled in Java, Web Development, SQL, JavaScript, and CRUD-based applications." />
+  <meta property="og:url" content="https://kavyanjali-patil.vercel.app/" />
+  <meta property="og:image" content="https://kavyanjali-patil.vercel.app/assets/images/og-image.jpg" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kavyanjali Patil | Software Engineer Portfolio" />
+  <meta name="twitter:description" content="Aspiring Software Engineer skilled in Java, Web Development, SQL, JavaScript, and CRUD-based applications." />
+  <meta name="twitter:image" content="https://kavyanjali-patil.vercel.app/assets/images/og-image.jpg" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Kavyanjali Basappa B Patil",
+    "jobTitle": "Aspiring Full Stack Developer",
+    "email": "mailto:patilsumitra500@gmail.com",
+    "telephone": "+91-7411395085",
+    "url": "https://kavyanjali-patil.vercel.app/",
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "Karnataka",
+      "addressCountry": "IN"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/kavyanjali-patil/",
+      "https://github.com/Kavyanjalibasappapatil"
+    ],
+    "knowsAbout": ["Java", "JavaScript", "SQL", "Web Development", "MySQL", "Machine Learning", "Generative AI"]
+  }
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👩‍💻</text></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div id="toast" class="toast-message"></div>
+  <!-- Loading Screen -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-bracket">&lt;</span>
+      <span class="loader-text">KP</span>
+      <span class="loader-bracket">/&gt;</span>
+    </div>
+  </div>
+
+  <!-- Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar" id="navbar" aria-label="Main navigation">
+      <a href="#home" class="nav-logo">KP<span>.</span></a>
+      <ul class="nav-menu" id="navMenu" role="list">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark and light mode">
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+        <button id="navToggle" class="hamburger" aria-label="Open navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- HERO -->
+    <section id="home" class="hero" aria-label="Introduction">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="gradient-blob blob-1"></div>
+        <div class="gradient-blob blob-2"></div>
+        <div class="grid-overlay"></div>
+      </div>
+      <div class="container hero-container">
+        <div class="hero-text">
+          <p class="hero-greeting reveal-up">👋 Hello, I'm</p>
+          <h1 class="hero-name reveal-up">Kavyanjali Basappa B Patil</h1>
+          <h2 class="hero-typing reveal-up">
+            <span id="typedText" aria-live="polite"></span><span class="cursor" aria-hidden="true">|</span>
+          </h2>
+          <p class="hero-tagline reveal-up">
+            Aspiring Software Engineer passionate about Java, Web Development, and building real-world solutions.
+          </p>
+          <div class="hero-meta reveal-up">
+            <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Karnataka, India</span>
+          </div>
+          <div class="hero-cta reveal-up">
+           <a href="assets/documents/Kavyanjali_resume.pdf"
+   download
+   class="btn btn-primary">
+
+    <i class="fa-solid fa-download"></i>
+    Download Resume
+
+</a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Contact Me
+            </a>
+            <a href="#projects" class="btn btn-ghost">
+              <i class="fa-solid fa-folder-open" aria-hidden="true"></i> View Projects
+            </a>
+          </div>
+          <div class="hero-socials reveal-up">
+            <a href="https://www.linkedin.com/in/kavyanjali-patil/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com/Kavyanjalibasappapatil" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="mailto:patilsumitra500@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="hero-photo reveal-up">
+  <div class="photo-ring">
+    <img src="assets/images/Profile.jpg"
+         alt="Kavyanjali Patil"
+         class="profile-image">
+
+    <div class="photo-badge">
+      <i class="fa-solid fa-code"></i>
+    </div>
+  </div>
+</div>
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="eyebrow">Get to know me</span>
+          <h2 id="about-heading">About Me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-card glass reveal-up">
+            <p>I am an aspiring Software Engineer with knowledge of Java, SQL, HTML, CSS, JavaScript, and Web Development concepts. I enjoy building CRUD-based applications and database-driven solutions.</p>
+            <p>Passionate about problem-solving, software development, and continuously learning new technologies including Machine Learning and Generative AI.</p>
+            <div class="about-quick-facts">
+              <div class="quick-fact"><i class="fa-solid fa-graduation-cap"></i> B.E. Information Science &amp; Engineering</div>
+              <div class="quick-fact"><i class="fa-solid fa-briefcase"></i> Web Development Intern, Grad Guru</div>
+              <div class="quick-fact"><i class="fa-solid fa-language"></i> Kannada &amp; English</div>
+            </div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-box glass reveal-up">
+              <i class="fa-solid fa-chart-line"></i>
+              <div class="stat-num">8.64</div>
+              <div class="stat-text">CGPA (B.E.)</div>
+            </div>
+            <div class="stat-box glass reveal-up">
+              <i class="fa-solid fa-award"></i>
+              <div class="stat-num">91%</div>
+              <div class="stat-text">PUC Score</div>
+            </div>
+            <div class="stat-box glass reveal-up">
+              <i class="fa-solid fa-award"></i>
+              <div class="stat-num">96.16%</div>
+              <div class="stat-text">SSLC Score</div>
+            </div>
+            <div class="stat-box glass reveal-up">
+              <i class="fa-solid fa-laptop-code"></i>
+              <div class="stat-num">3+</div>
+              <div class="stat-text">Projects Built</div>
+            </div>
+            <div class="stat-box glass reveal-up">
+              <i class="fa-solid fa-certificate"></i>
+              <div class="stat-num">2+</div>
+              <div class="stat-text">Certifications</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section-alt" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="eyebrow">What I work with</span>
+          <h2 id="skills-heading">Skills &amp; Technologies</h2>
+        </div>
+        <div class="skills-grid">
+
+          <div class="skill-card glass reveal-up">
+            <h3><i class="fa-solid fa-code"></i> Languages</h3>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Java</span><span>85%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Python</span><span>70%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>JavaScript</span><span>85%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="78"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>SQL</span><span>80%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-card glass reveal-up">
+            <h3><i class="fa-solid fa-palette"></i> Frontend</h3>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>HTML5</span><span>95%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>CSS3</span><span>90%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Bootstrap</span><span>75%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-card glass reveal-up">
+            <h3><i class="fa-solid fa-server"></i> Backend</h3>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>JDBC</span><span>70%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="72"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>PHP</span><span>70%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="68"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Node.js</span><span>65%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="65"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-card glass reveal-up">
+            <h3><i class="fa-solid fa-database"></i> Database</h3>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>MySQL</span><span>80%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-card glass reveal-up">
+            <h3><i class="fa-solid fa-wrench"></i> Tools</h3>
+            <div class="skill-pills">
+              <span class="pill"><i class="fa-brands fa-git-alt"></i> Git</span>
+              <span class="pill"><i class="fa-brands fa-github"></i> GitHub</span>
+              <span class="pill"><i class="fa-solid fa-laptop-code"></i> VS Code</span>
+            </div>
+            <h3 class="skill-subhead"><i class="fa-solid fa-cubes"></i> Concepts</h3>
+            <div class="skill-pills">
+              <span class="pill">OOP</span>
+              <span class="pill">DBMS</span>
+              <span class="pill">Data Structures</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass reveal-up">
+            <h3><i class="fa-solid fa-robot"></i> AI / ML</h3>
+            <div class="skill-pills">
+              <span class="pill pill-accent">Machine Learning Basics</span>
+              <span class="pill pill-accent">Generative AI</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section" aria-labelledby="exp-heading">
+  <div class="container">
+    <div class="section-head reveal-up">
+      <span class="eyebrow">Where I've worked</span>
+      <h2 id="exp-heading">Experience</h2>
+    </div>
+
+    <ol class="timeline">
+      <li class="timeline-item reveal-up">
+        <div class="timeline-marker"><i class="fa-solid fa-briefcase"></i></div>
+        <div class="timeline-content glass">
+          <span class="timeline-date">Jan 2026 – Mar 2026</span>
+          <h3>Web Development Intern</h3>
+          <p class="timeline-org">Grad Guru</p>
+
+          <ul>
+            <li>Completed a 3-month internship in Web Development.</li>
+            <li>Developed CRUD-based web applications.</li>
+            <li>Implemented backend integration and database connectivity.</li>
+            <li>Improved user interaction and website functionality.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section section-alt" aria-labelledby="proj-heading">
+  <div class="container">
+    <div class="section-head reveal-up">
+      <span class="eyebrow">What I've built</span>
+      <h2 id="proj-heading">Projects</h2>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- Funngro -->
+      <article class="project-card glass reveal-up">
+        <div class="project-icon">
+          <i class="fa-solid fa-globe"></i>
+        </div>
+
+        <h3>Funngro Website Revamp</h3>
+
+        <p>Developed a responsive website using Next.js and TypeScript with Technical SEO optimization.</p>
+
+        <ul class="project-feature-list">
+          <li><i class="fa-solid fa-check"></i> Next.js + TypeScript</li>
+          <li><i class="fa-solid fa-check"></i> Technical SEO</li>
+          <li><i class="fa-solid fa-check"></i> Responsive Design</li>
+        </ul>
+
+        <div class="project-tech">
+          <span class="tech-chip">Next.js</span>
+          <span class="tech-chip">TypeScript</span>
+          <span class="tech-chip">Tailwind CSS</span>
+          <span class="tech-chip">SEO</span>
+        </div>
+
+        <div class="project-links">
+          <a href="https://funngro-ddgc-one.vercel.app/" target="_blank" class="btn btn-sm btn-primary">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+          </a>
+
+          <a href="https://github.com/Kavyanjalibasappapatil/Funngro" target="_blank" class="btn btn-sm btn-outline">
+            <i class="fa-brands fa-github"></i> GitHub
+          </a>
+        </div>
+      </article>
+      
+      <!-- Thought for 3 Seconds -->
+<article class="project-card glass reveal-up">
+
+    <div class="project-icon">
+        <i class="fa-solid fa-brain"></i>
+    </div>
+    
+    <h3>Future Scope</h3>
+
+    <p>
+        An AI-powered web application that predicts a user's future lifestyle
+        based on daily habits. It analyzes productivity, health, learning,
+        finance, and creativity using interactive charts and intelligent
+        scoring.
+    </p>
+
+    <ul class="project-feature-list">
+        <li><i class="fa-solid fa-check"></i> AI-inspired User Interface</li>
+        <li><i class="fa-solid fa-check"></i> Habit Prediction Engine</li>
+        <li><i class="fa-solid fa-check"></i> Interactive Charts</li>
+        <li><i class="fa-solid fa-check"></i> Local Storage Support</li>
+    </ul>
+
+    <div class="project-tech">
+        <span class="tech-chip">Next.js</span>
+        <span class="tech-chip">TypeScript</span>
+        <span class="tech-chip">Chart.js</span>
+        <span class="tech-chip">Bootstrap</span>
+        <span class="tech-chip">Font Awesome</span>
+        <span class="tech-chip">Animate.css</span>
+    </div>
+
+    <div class="project-links">
+
+        <a href="https://futurescope-ai-alpha.vercel.app/"
+           target="_blank"
+           class="btn btn-sm btn-primary">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            Live Demo
+        </a>
+
+        <a href="https://github.com/Kavyanjalibasappapatil/futurescope-ai"
+           target="_blank"
+           class="btn btn-sm btn-outline">
+            <i class="fa-brands fa-github"></i>
+            GitHub
+        </a>
+
+    </div>
+
+</article>
+
+      <!-- Car Rental -->
+      <article class="project-card glass reveal-up">
+        <div class="project-icon">
+          <i class="fa-solid fa-car"></i>
+        </div>
+
+        <h3>Car Rental Management System</h3>
+
+        <p>Developed a web-based application to manage car bookings and customer records.</p>
+
+        <ul class="project-feature-list">
+          <li><i class="fa-solid fa-check"></i> CRUD Operations</li>
+          <li><i class="fa-solid fa-check"></i> Booking Management</li>
+          <li><i class="fa-solid fa-check"></i> MySQL Database</li>
+        </ul>
+
+        <div class="project-tech">
+          <span class="tech-chip">HTML</span>
+          <span class="tech-chip">CSS</span>
+          <span class="tech-chip">PHP</span>
+          <span class="tech-chip">MySQL</span>
+        </div>
+
+        <div class="project-links">
+          <a href="https://github.com/Kavyanjalibasappapatil" target="_blank" class="btn btn-sm btn-outline">
+            <i class="fa-brands fa-github"></i> GitHub
+          </a>
+        </div>
+      </article>
+
+      <!-- CRUD -->
+      <article class="project-card glass reveal-up">
+        <div class="project-icon">
+          <i class="fa-solid fa-table-list"></i>
+        </div>
+
+        <h3>CRUD Web Application</h3>
+
+<p>
+  Developed a responsive CRUD web application for managing data with
+  Create, Read, Update, and Delete operations.
+</p>
+
+        <ul class="project-feature-list">
+          <li><i class="fa-solid fa-check"></i> CRUD Operations</li>
+          <li><i class="fa-solid fa-check"></i> Database Integration</li>
+          <li><i class="fa-solid fa-check"></i> Responsive UI</li>
+        </ul>
+
+        <div class="project-tech">
+          <span class="tech-chip">HTML</span>
+          <span class="tech-chip">CSS</span>
+          <span class="tech-chip">JavaScript</span>
+          <span class="tech-chip">MySQL</span>
+        </div>
+
+        <div class="project-links">
+          
+           <a href="https://crud-project-drab-five.vercel.app/"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="btn btn-sm btn-primary">
+    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+  </a>
+  <a href="https://github.com/Kavyanjalibasappapatil/CRUD-Project" target="_blank"      rel="noopener noreferrer"
+ class="btn btn-sm btn-outline">
+            <i class="fa-brands fa-github"></i> GitHub
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section" aria-labelledby="edu-heading">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="eyebrow">My academic path</span>
+          <h2 id="edu-heading">Education</h2>
+        </div>
+        <ol class="timeline">
+          <li class="timeline-item reveal-up">
+            <div class="timeline-marker"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="timeline-content glass">
+              <span class="timeline-date">2023 – 2027</span>
+              <h3>Bachelor of Engineering — Information Science &amp; Engineering</h3>
+              <p class="timeline-org">Basaveshwar Engineering College, Bagalkote</p>
+              <span class="badge-score">CGPA: 8.64</span>
+            </div>
+          </li>
+          <li class="timeline-item reveal-up">
+            <div class="timeline-marker"><i class="fa-solid fa-school"></i></div>
+            <div class="timeline-content glass">
+              <span class="timeline-date">2021 – 2023</span>
+              <h3>PUC (12th) — Science</h3>
+              <p class="timeline-org">Konnur Science PU College, Yallatti</p>
+              <span class="badge-score">91%</span>
+            </div>
+          </li>
+          <li class="timeline-item reveal-up">
+            <div class="timeline-marker"><i class="fa-solid fa-book"></i></div>
+            <div class="timeline-content glass">
+              <span class="timeline-date">2020 – 2021</span>
+              <h3>SSLC</h3>
+              <p class="timeline-org">Shree Basavaroodha High School, Kottalagi</p>
+              <span class="badge-score">96.16%</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+<!-- Certification-->
+<div id="certificateModal" class="certificate-modal">
+
+    <span class="close-modal" onclick="closeCertificate()">
+        &times;
+    </span>
+
+    <img
+        id="certificateImage"
+        class="certificate-image"
+        src=""
+        alt="Certificate">
+
+</div>
+
+   <section id="certifications" class="section section-alt" aria-labelledby="cert-heading">
+  <div class="container">
+    <div class="section-head reveal-up">
+      <span class="eyebrow">Verified learning</span>
+      <h2 id="cert-heading">Certifications</h2>
+    </div>
+
+    <div class="cert-grid">
+
+      <div class="cert-card glass reveal-up"
+           onclick="openCertificate('assets/images/Natural_Language_Processing.jpg')">
+
+        <div class="cert-icon">
+          <i class="fa-solid fa-certificate"></i>
+        </div>
+
+        <div>
+          <h3>Natural Language Processing</h3>
+          <p>NPTEL · IIT</p>
+
+          <span class="view-cert">
+            View Certificate
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </span>
+
+        </div>
+      </div>
+
+
+      <div class="cert-card glass reveal-up"
+           onclick="openCertificate('assets/images/Smart_cities.jpg')">
+
+        <div class="cert-icon">
+          <i class="fa-solid fa-city"></i>
+        </div>
+
+        <div>
+          <h3>Smart Cities</h3>
+          <p>NPTEL · IIT</p>
+
+          <span class="view-cert">
+            View Certificate
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </span>
+
+        </div>
+      </div>
+      
+      <!-- Internship Certificate -->
+<div class="cert-card glass reveal-up"
+     onclick="openCertificate('assets/images/Web_development_intrenship.jpg')">
+
+    <div class="cert-icon">
+        <i class="fa-solid fa-briefcase"></i>
+    </div>
+
+    <div>
+        <h3>Web Development Internship</h3>
+        <p>Grad Guru · Internship Completion Certificate</p>
+
+        <span class="view-cert">
+            View Certificate
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </span>
+    </div>
+
+</div>
+
+      <div class="cert-card glass reveal-up"
+           onclick="openCertificate('assets/images/Privacy_and_Security_In_Online_Social_Medid.jpg')">
+
+        <div class="cert-icon">
+          <i class="fa-solid fa-shield-halved"></i>
+        </div>
+
+        <div>
+          <h3>Privacy and Security in Online Social Media</h3>
+          <p>NPTEL · IIT</p>
+
+          <span class="view-cert">
+            View Certificate
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </span>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="eyebrow">Let's talk</span>
+          <h2 id="contact-heading">Contact Me</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal-up">
+            
+            <a href="mailto:patilsumitra500@gmail.com" class="contact-row glass">
+              <i class="fa-solid fa-envelope"></i>
+              <div><span>Email</span><strong>kavyanjalibpatil@gmail.com</strong></div>
+            </a>
+            <a href="https://www.linkedin.com/in/kavyanjali-patil/" target="_blank" rel="noopener noreferrer" class="contact-row glass">
+              <i class="fa-brands fa-linkedin-in"></i>
+              <div><span>LinkedIn</span><strong>kavyanjali-patil</strong></div>
+            </a>
+            <a href="https://github.com/Kavyanjalibasappapatil" target="_blank" rel="noopener noreferrer" class="contact-row glass">
+              <i class="fa-brands fa-github"></i>
+              <div><span>GitHub</span><strong>Kavyanjalibasappapatil</strong></div>
+            </a>
+            <div class="contact-row glass">
+              <i class="fa-solid fa-location-dot"></i>
+              <div><span>Location</span><strong>Karnataka, India</strong></div>
+            </div>
+          </div>
+
+          <form class="contact-form glass" id="contactForm" novalidate>
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required minlength="2" autocomplete="name" />
+              <span class="form-error" id="nameError" role="alert"></span>
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required autocomplete="email" />
+              <span class="form-error" id="emailError" role="alert"></span>
+            </div>
+            <div class="form-field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required minlength="3" />
+              <span class="form-error" id="subjectError" role="alert"></span>
+            </div>
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+              <span class="form-error" id="messageError" role="alert"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+            <p class="form-success" id="formSuccess" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="nav-logo">KP<span>.</span></a>
+      <ul class="footer-links" role="list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="footer-socials">
+        <a href="https://github.com/Kavyanjalibasappapatil" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/kavyanjali-patil/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:patilsumitra500@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Kavyanjali Basappa B Patil. All rights reserved.</p>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+emailjs.init("G-HWKcSU8OM1V_3_p");
+</script>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
